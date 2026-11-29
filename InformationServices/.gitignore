@@ -1,0 +1,73 @@
+# Maven build output
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Maven wrapper: keep the scripts and config, ignore only the downloaded jar
+# (do NOT ignore mvnw, mvnw.cmd or .mvn/wrapper/maven-wrapper.properties)
+
+# Logs
+*.log
+logs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Local environment and secrets
+.env
+*.env.local
+application-local.yml
+application-local.properties
+
+# Temp and editor backups
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+
+# JVM crash and heap dumps
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# Agent files
+AGENTS.md
+subject.md
+opencode.json
+.opencode/
