@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: CountriesApplication
+
+server:
+  port: 0
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+restcountries:
+  api:
+    base-url: https://api.restcountries.com
+    token: ${RESTCOUNTRIES_TOKEN}
