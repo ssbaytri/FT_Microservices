@@ -1,0 +1,30 @@
+services:
+  service-discovery:
+    build: ./ServiceDiscoveryApplication
+    ports:
+      - "8761:8761"
+
+  countries:
+    build: ./CountriesApplication
+    env_file:
+      - ./CountriesApplication/.env
+    environment:
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://service-discovery:8761/eureka
+    depends_on:
+      - service-discovery
+
+  covid:
+    build: ./CovidApplication
+    environment:
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://service-discovery:8761/eureka
+    depends_on:
+      - service-discovery
+
+  aggregator:
+    build: ./AggregatorApplication
+    environment:
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://service-discovery:8761/eureka
+    depends_on:
+      - service-discovery
+      - countries
+      - covid
