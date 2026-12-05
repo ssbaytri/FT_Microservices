@@ -28,3 +28,13 @@ services:
       - service-discovery
       - countries
       - covid
+
+  api-gateway:
+    build: ./ApiGatewayApplication
+    ports:
+      - "80:80"
+    environment:
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://service-discovery:8761/eureka
+    depends_on:
+      - service-discovery
+      - aggregator
