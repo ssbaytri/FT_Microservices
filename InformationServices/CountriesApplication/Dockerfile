@@ -8,7 +8,7 @@ COPY src ./src
 RUN mvn -B package -DskipTests
 
 # ---- Runtime stage ----
-FROM eclipse-temurin:25-jre
+FROM ghcr.io/graalvm/jdk-community:25i6
 WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 # Port is assigned at runtime (server.port=0); discovery is done via Eureka
