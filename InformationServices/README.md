@@ -300,5 +300,6 @@ InformationServices/
 └── README.md
 ```
 
-Each application is an independent Maven project with its own `pom.xml`,
-`Dockerfile` and `data.sql`.
+Each application is an independent Maven project with its own `pom.xml` and
+`Dockerfile`. None of them has a database (the subject forbids it for this
+exercise).
